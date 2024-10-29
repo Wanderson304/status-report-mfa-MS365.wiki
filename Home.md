@@ -18,4 +18,4 @@ BAIXAR E INSTALAR
 
 CÓDIGO DO SCRIPT
 
-[CLIQUE AQUI PARA ACESSAR O CÓDIGO DO SCRIPT](https://github.com/Wanderson304/Script-manutencao-para-Widnows/tree/main)
+[CLIQUE AQUI PARA ACESSAR O CÓDIGO DO SCRIPT](https://github.com/Wanderson304/status-report-mfa-MS365/blob/main/status-report-mfa-MS365.ps1)
