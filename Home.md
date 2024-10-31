@@ -1,6 +1,6 @@
 O QUE É ESSE SCRIPT ?
 
-Olá, esse script foi criado para criar um relatório em CSV do status doe MFA dos usuários do Office 365.
+Olá, esse script foi criado para criar um relatório em CSV do status de MFA dos usuários do Office 365.
 
 Obs: [[Indicado para verificar quais usuário do Microsoft 365 não estão usando MFA]]
 
